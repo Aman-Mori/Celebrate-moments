@@ -25,7 +25,7 @@ Every occasion comes with its own colour theme, personalised wishes, celebration
 | 🙏 Thank You | | |
 
 Even difficult days deserve kindness. Breakup / Healing and Feeling Sad modes create a comforting atmosphere with thoughtful messages.
-🎆  happy New Year 
+ 
 ## ✨ Features
 
 - 🎬 **Magical Welcome Experience:** Cinematic transitions, glowing effects and smooth animations.
