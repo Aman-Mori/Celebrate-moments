@@ -1,4 +1,4 @@
-# 🎉 Celebrate Every Moment
+# 🎉 Celebrate Every Moment 
 
 A fun, interactive and magical **celebration web app** that turns special moments into unforgettable experiences. ✨
 
@@ -18,14 +18,14 @@ Every occasion comes with its own colour theme, personalised wishes, celebration
 |---|---|---|
 | 🎂 Birthday | 💞 Anniversary | 💍 Wedding |
 | 🎓 Graduation | 🚀 New Job / Promotion | 🏆 Congratulations |
-| 🎆 New Year | 🪔 Diwali | 👶 New Baby |
+| 🎆 New Year  | 🪔 Diwali | 👶 New Baby |
 | ❤️ Love / Valentine | 🩹 Breakup / Healing | 🌦️ Feeling Sad |
 | ✨ Special Moment | 🌈 Holi | 🎄 Christmas |
 | 💃 Navratri | 🎀 Raksha Bandhan | 🪁 Makar Sankranti |
 | 🙏 Thank You | | |
 
 Even difficult days deserve kindness. Breakup / Healing and Feeling Sad modes create a comforting atmosphere with thoughtful messages.
-
+🎆  happy New Year 
 ## ✨ Features
 
 - 🎬 **Magical Welcome Experience:** Cinematic transitions, glowing effects and smooth animations.
